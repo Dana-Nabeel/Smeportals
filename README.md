@@ -8,7 +8,7 @@ A front-end clone of the Portals agency website: 19 responsive pages for its ser
 
 ## Features
 
-- Cards are built with JavaScript from one data file, so a change in one place updates every page
+- Cards and shared sections are built with JavaScript from one data file, so a change in one place updates every page
 - Moving strip of client logos and a testimonials carousel
 - Counters that start when you scroll to them
 - Contact form that checks the required fields and marks the empty ones
@@ -31,14 +31,15 @@ There is nothing to install. Open `home.html` in a browser.
 
 ```
 *.html          Pages (start from home.html)
-js/data.js      Content of the cards: projects, services, clients, testimonials
+js/data.js      Content: projects, services, clients, testimonials, contact details
+js/sections.js  Sections shared between pages: contact form, counters, project page and more
 js/cards.js     Card templates
 js/script.js    Counters, carousels and the contact form
 css/style.css   Styles
 images/         Logo, photos and icons
 ```
 
-To add a project, add one line to `projects` in `js/data.js` and create its page.
+To add a project, add it to `projects` in `js/data.js`, then copy any project page and give it the name you wrote in `link`.
 
 ## Notes
 

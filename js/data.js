@@ -45,17 +45,106 @@ const clients = [
   "78.png", "79.png", "client1.png", "headerar.png", "81.jpg", "82.png", "83.png",
 ];
 
-// All projects, used on the projects page, the case studies and the service pages
+// All projects. "text" is the short description on the cards; category, summary, includes, gallery and
+// behance fill the project's own page. Used on the projects page, the case studies and the service pages
 const projects = [
-  { title: "wall mural design", text: "Wall mural design for the interior facilities of Al Ma’arefa University, Diriyah", image: "0002.png", link: "Wall Mural Design.html" },
-  { title: "prince sultan college", text: "Producing a motion graphic video, including scenario, writing, drawing, moving and voice over", image: "03-2048x1127.jpg", link: "Prince Sultan College.html" },
-  { title: "search x", text: "An agreement signed with Search X to provide marketing and software services, including websites", image: "04-2048x1127.jpg", link: "Search x.html" },
-  { title: "rawd aljinan", text: "An agreement signed with Rawd Al-Jinan Schools to provide marketing and software services", image: "01-2048x1127.jpg", link: "Rawd Aljinan.html" },
-  { title: "a2 solution branding", text: "An agreement signed with A2 Solutions Company for branding", image: "Soultions-Logo-01.jpg", link: "A2 Solution.html" },
-  { title: "booth design", text: "This Booth is designed for one of our clients who participated in GITEX Dubai", image: "both.png", link: "Booth Design.html" },
-  { title: "Ihtiwa'a platform", text: "An agreement signed with Ihtiwa’a Platform to provide marketing and software services", image: "5-2048x1127.jpg", link: "Ihtiwa'a Platform.html" },
-  { title: "Eysar", text: "An agreement signed with Eysar to provide marketing and software services, including branding", image: "6-2048x1127.jpg", link: "Eysar.html" },
-  { title: "Boyoot", text: "Boyoot is an e-store that sells skin, body, and hair care products", image: "7-1-2048x1127.jpg", link: "boyoot.html" },
+  {
+    title: "wall mural design",
+    text: "Wall mural design for the interior facilities of Al Ma’arefa University, Diriyah",
+    image: "0002.png",
+    link: "Wall Mural Design.html",
+    summary: "Wall mural design for the interior facilities of Al Ma’arefa University, Diriyah",
+    about: "Despite the project’s complexity, it was completed in record time. +300 designs have been created in 5 days. In terms of size, the wall mural designs ranged from 4 meters to 30 meters, with a total area of 2350 square meters",
+    gallery: ["WhatsApp-Image-2023-03-30-at-2.00.17-PM.jpeg", "WhatsApp-Image-2023-03-30-at-2.00.17-PM-1.jpeg"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "prince sultan college",
+    text: "Producing a motion graphic video, including scenario, writing, drawing, moving and voice over",
+    image: "03-2048x1127.jpg",
+    link: "Prince Sultan College.html",
+    category: "motion graphic/",
+    summary: "Producing Motion Graphic Video",
+    includes: ["scenario writing", "drawing", "moving", "voice over"],
+    gallery: ["03-2048x1127.jpg"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "search x",
+    text: "An agreement signed with Search X to provide marketing and software services, including websites",
+    image: "04-2048x1127.jpg",
+    link: "Search x.html",
+    category: "UX\\UI/web design and development/",
+    summary: "An agreement signed with Search X to provide Marketing and Software services",
+    includes: ["website development", "UX\\UI design", "content writing", "translation"],
+    gallery: ["Macbook_Air_Mockup_3.png", "Macbook_Air_Mockup_7.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "rawd aljinan",
+    text: "An agreement signed with Rawd Al-Jinan Schools to provide marketing and software services",
+    image: "01-2048x1127.jpg",
+    link: "Rawd Aljinan.html",
+    category: "mobile app development/uX\\UI/",
+    summary: "An agreement signed with Rawd Al-Jinan Schools to provide marketing and software services",
+    includes: ["website design and development", "social media managing", "social media designs", "content writing", "pay ads campaigns", "mobile app design and development"],
+    gallery: ["Free_iPhone_11_Pro_Mockup_2-1.png", "Free_iPhone_11_Pro_Mockup_3-1.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "a2 solution branding",
+    text: "An agreement signed with A2 Solutions Company for branding",
+    image: "Soultions-Logo-01.jpg",
+    link: "A2 Solution.html",
+    category: "branding/",
+    summary: "An agreement has been signed with A2 Solutions Company for the purpose of completing the branding project",
+    includes: ["logo design", "brochure design", "folder design", "business card design", "banner mockup"],
+    gallery: ["Soultions-Logo-01.jpg", "A4-Folder-and-Paper-Mockups.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "booth design",
+    text: "This Booth is designed for one of our clients who participated in GITEX Dubai",
+    image: "both.png",
+    link: "Booth Design.html",
+    category: "branding/",
+    summary: "This Booth is designed for one of our clients who participated in GITEX Dubai 2022 Exhibition",
+    gallery: ["both.png", "both2.png", "both3.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "Ihtiwa'a platform",
+    text: "An agreement signed with Ihtiwa’a Platform to provide marketing and software services",
+    image: "5-2048x1127.jpg",
+    link: "Ihtiwa'a Platform.html",
+    category: "mobile app development/",
+    summary: "An agreement signed with Ihtiwa’a Platform to provide marketing and software services",
+    includes: ["mobile app design and development"],
+    gallery: ["Free_iPhone_13_Mockup_3-1.png", "Free_iPhone_13_Mockup_4-1.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "Eysar",
+    text: "An agreement signed with Eysar to provide marketing and software services, including branding",
+    image: "6-2048x1127.jpg",
+    link: "Eysar.html",
+    category: "branding/web design and development/",
+    summary: "An agreement signed with Eysar to provide Marketing and Software services",
+    includes: ["website design and development", "branding"],
+    gallery: ["Envelope-and-A4-Paper.png", "stickers-1.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
+  {
+    title: "Boyoot",
+    text: "Boyoot is an e-store that sells skin, body, and hair care products",
+    image: "7-1-2048x1127.jpg",
+    link: "boyoot.html",
+    category: "social media design/",
+    summary: "Boyoot is an e-store that sells skin, body, and hair care products. We are responsible for all the Digital Marketing Activities for our partner Boyoot",
+    includes: ["website development", "social media managing", "social media designs", "content creation", "paid ads", "branding", "sales", "video creation"],
+    gallery: ["3 (1).png", "1.png"],
+    behance: "https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah",
+  },
 ];
 
 // Marketing services
@@ -110,3 +199,35 @@ const icons = {
   crm: `<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path opacity="0.2" d="M4.87995 9.99916C4.79228 10.1479 4.74606 10.3173 4.74609 10.4899V22.4087C4.74609 22.5802 4.79173 22.7487 4.87832 22.8967C4.96491 23.0448 5.08933 23.1671 5.23882 23.2512L15.8717 29.2322C16.0164 29.3136 16.1796 29.3563 16.3456 29.3563L16.3468 29.3563L16.4603 16.4493L4.87997 9.99917L4.87995 9.99916Z" fill="#0A2669"></path><path d="M27.9451 22.4087V10.4899C27.9451 10.3184 27.8994 10.15 27.8129 10.0019C27.7263 9.85389 27.6018 9.73155 27.4524 9.64746L16.8195 3.66647C16.6748 3.58508 16.5116 3.54233 16.3456 3.54233C16.1796 3.54233 16.0164 3.58508 15.8717 3.66647L5.23882 9.64746C5.08933 9.73155 4.96491 9.85389 4.87832 10.0019C4.79173 10.15 4.74609 10.3184 4.74609 10.4899V22.4087C4.74609 22.5802 4.79173 22.7487 4.87832 22.8967C4.96491 23.0448 5.08933 23.1671 5.23882 23.2512L15.8717 29.2322C16.0164 29.3136 16.1796 29.3563 16.3456 29.3563C16.5116 29.3563 16.6748 29.3136 16.8195 29.2322L27.4524 23.2512C27.6018 23.1671 27.7263 23.0448 27.8129 22.8967C27.8994 22.7487 27.9451 22.5802 27.9451 22.4087Z" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M22.2679 19.4109V13.1279L10.5449 6.66225" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M27.8107 10.0004L16.4592 16.4493L4.87891 9.99916" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16.4611 16.4493L16.3477 29.3563" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path></svg>`,
   ai: `<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path opacity="0.2" d="M25.6805 16.3809L22.3715 9.68337H8.83876L5.52967 16.381C5.45116 16.5399 5.41786 16.7174 5.43342 16.8939C5.44897 17.0705 5.51279 17.2394 5.61788 17.3822L15.6051 30.9491L25.5923 17.3821C25.6974 17.2394 25.7612 17.0705 25.7768 16.8939C25.7924 16.7173 25.7591 16.5398 25.6805 16.3809V16.3809ZM15.6051 19.3496C15.1272 19.3496 14.66 19.2079 14.2626 18.9424C13.8652 18.6768 13.5554 18.2994 13.3725 17.8578C13.1896 17.4163 13.1418 16.9304 13.235 16.4616C13.3282 15.9928 13.5584 15.5623 13.8964 15.2243C14.2343 14.8863 14.6649 14.6562 15.1337 14.5629C15.6024 14.4697 16.0883 14.5175 16.5299 14.7004C16.9715 14.8833 17.3489 15.1931 17.6144 15.5905C17.88 15.9879 18.0217 16.4551 18.0217 16.9331C18.0217 17.2504 17.9592 17.5646 17.8377 17.8578C17.7163 18.151 17.5383 18.4174 17.3139 18.6418C17.0895 18.8662 16.8231 19.0442 16.5299 19.1657C16.2367 19.2871 15.9225 19.3496 15.6051 19.3496V19.3496Z" fill="#0A2669"></path><path d="M15.6055 19.3496L15.6055 30.9491" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15.6041 19.3496C16.9387 19.3496 18.0206 18.2677 18.0206 16.9331C18.0206 15.5984 16.9387 14.5165 15.6041 14.5165C14.2694 14.5165 13.1875 15.5984 13.1875 16.9331C13.1875 18.2677 14.2694 19.3496 15.6041 19.3496Z" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8.83789 9.68337V4.85025C8.83789 4.59388 8.93973 4.34802 9.12101 4.16674C9.30229 3.98547 9.54815 3.88363 9.80452 3.88363H21.404C21.6604 3.88363 21.9062 3.98547 22.0875 4.16674C22.2688 4.34802 22.3706 4.59388 22.3706 4.85025V9.68337" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8.83876 9.68337L5.52969 16.381C5.45117 16.5399 5.41786 16.7174 5.43341 16.8939C5.44897 17.0705 5.51278 17.2394 5.61787 17.3822L15.6051 30.9491L25.5924 17.3821C25.6974 17.2394 25.7613 17.0705 25.7768 16.8939C25.7924 16.7173 25.7591 16.5398 25.6805 16.3809L22.3715 9.68337H8.83876Z" stroke="#0A2669" stroke-width="1.93325" stroke-linecap="round" stroke-linejoin="round"></path></svg>`,
 };
+
+// Contact details, used in the contact section and on the contact page
+const contact = {
+  email: "info@smeportals.com",
+  phone: "+966539411885",
+  address: "imam muhammed ibn saud islamic, alfalah district- Riyadh",
+  map: "https://www.google.com/maps/search/?api=1&query=Alfalah+District+Riyadh",
+};
+
+const socialLinks = [
+  { name: "Facebook", image: "facebook-app-symbol.png", link: "https://www.facebook.com/SmePortals" },
+  { name: "Behance", image: "behance.png", link: "https://www.behance.net/Portals-sa" },
+  { name: "Instagram", image: "instagram.png", link: "https://www.instagram.com/smeportals/" },
+  { name: "LinkedIn", image: "linkedin.png", link: "https://www.linkedin.com/company/smeportals/" },
+  { name: "Twitter", image: "twitter.png", link: "https://twitter.com/SmePortals" },
+];
+
+// Options of the "Services" list in the contact form
+const formServices = [
+  "Artificial Intelligence",
+  "Mobile App Development",
+  "Web Design and Development",
+  "Customer Relation Management System",
+  "Paid Ads Campaigns",
+  "Creative Design Services",
+  "Social Media Management",
+  "Search Engine Optimization",
+  "Content Creation",
+  "Marketing Consulting Services",
+];
+
+const frameworks = ["laravel", "net mvc", "wordPress", "sharePoint"];

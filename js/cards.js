@@ -1,8 +1,6 @@
 // Builds the repeated cards from data.js.
 // Each <div data-cards="name"> in the HTML is filled by the template with the same name.
 
-const img = (file, cls = "", alt = "") => `<img src="images/${file}" class="${cls}" alt="${alt}">`;
-
 const statCard = (stat) => `
   <div class="col-6">
     <div class="num-card d-flex justify-content-start align-items-center p-4 mb-3" style="background-color: ${stat.color};">
@@ -142,7 +140,6 @@ const valueCard = (value) => `
   </div>`;
 
 // a case study should not suggest itself
-const currentPage = decodeURIComponent(location.pathname.split("/").pop());
 const otherProjects = projects.filter((project) => project.link !== currentPage).slice(0, 3);
 
 const sections = {

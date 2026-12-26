@@ -57,138 +57,11 @@
     </nav>
 
     <main class="home pt-5 mt-5">
-        <section class="project-sec">
-            <div class="container mt-5 py-5">
-                <div class="path d-flex">
-                    <p class="fw-light text-capitalize">social media design/</p>
-                </div>
-                <h6 class="fw-medium text-capitalize text-start my-5">boyoot</h6>
-                <h4 class="fw-normal text-start mb-5">Boyoot is an e-store that sells skin, body, and hair care products. We are responsible for all the Digital Marketing Activities for our partner Boyoot</h4>
-                <p class="mb-4 text-capitalize"><strong>including:</strong> </p>
-                <ul >
-                    <li class="text-capitalize fw-light ">website development</li>
-                    <li class="text-capitalize fw-light ">social media managing</li>
-                    <li class="text-capitalize fw-light ">social media designs</li>
-                    <li class="text-capitalize fw-light ">content creation</li>
-                    <li class="text-capitalize fw-light ">paid ads </li>
-                    <li class="text-capitalize fw-light ">branding</li>
-                    <li class="text-capitalize fw-light ">sales</li>
-                    <li class="text-capitalize fw-light ">video creation</li>
-
-                </ul>
-
-                <div class="text-center">
-                    <div class="row">
-                        <div class="col-12 col-md-6 px-3 my-3">
-                            <img src="images/3 (1).png" class="w-100" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 px-3 my-3">
-                            <img src="images/1.png" class="w-100" alt="">
-                        </div>
-                    </div>
-                </div>
-                <!-- behance link -->
-                <div class="text-center my-5 pt-4">
-                    <h6 class="text-capitalize text-center fw-medium ">project link to behance</h6>
-                    <div class="row justify-content-center">
-                        <div class="col-lg-3 col-md-6 col-8">
-                            <a href="https://www.behance.net/gallery/164451749/Wall-mural-design-for-the-interior-facilities-of-Al-Marefa-University-Diriyah" target="_blank" class="veiw d-flex justify-content-center align-items-center w-100 py-2 mt-3">
-                                <p class="text-center fw-semibold text-capitalize">view for behance</p>
-                                <i class="fa-solid fa-arrow-right text-center mx-2 position-relative top-0"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="last-proj pb-5 mb-5">
-            <div class="container">
-                <div class="selected-title pt-4 my-5">
-                    <h6 class="text-start fw-medium">Last projects</h6>
-                </div>
-                <div class="row" data-cards="otherProjects"></div>
-            </div>
-        </section>
+        <div data-section="projectDetails"></div>
+        <div data-section="lastProjects"></div>
         
         <!-- Applying section -->
-         <div class="applying">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6 col-12 pt-5">
-                        <h2 class= "text-capitalize fw-semibold text-start">get in touch!</h2>
-                        <p class="text-capitalize fw-light text-start m-0 w-100" style="color: #102f77e1;">looking for innovation and excellence for your business?</p>
-                        <div class="d-flex align-items-center justify-content-evenly justify-content-lg-start mt-5">
-                            <!-- email -->
-                            <div class="contact-info text-center">
-                                <img src="images/mail.png" class="ms-1" alt="email">
-                                <p class="text-uppercase fw-normal m-0 text-center">Email address</p>
-                                <a class="text-decoration-none text-center" href="mailto:info@smeportals.com"><h5 class="text-center fw-normal">info@smeportals.com</h5></a>
-                            </div>
-                            <!-- phone number -->
-                            <div class="contact-info text-center">
-                                <img src="images/phone.png" class="ms-1"  alt="">
-                                <p class="text-uppercase fw-normal m-0 text-center">Phone Number</p>
-                                <a class="text-decoration-none" href="tel:+966539411885"><h5 class="text-center fw-normal">+966539411885</h5></a>
-                            </div>
-                        </div>
-                    </div>
-<!-- form -->
-                    <div class="col-lg-6 col-12 mt-5 mt-lg-0">
-                        <div class="apply-form">
-                            <form id="contactForm" novalidate>
-                                <div class="row">
-                                    <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="fname"> First Name *</label>
-                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="text" name="fname" id="fname" placeholder="First Name">
-                                    </div>
-                                    <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="lname"> Last Name *</label>
-                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="text" name="lname" id="lname" placeholder="Last Name">
-                                    </div>
-                                    <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="cname"> Company *</label>
-                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="text" name="cname" id="cname" placeholder="Company Name">
-                                    </div>
-                                    <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="service"> Services *</label>
-                                        <div class="dropdown">
-                                            <input type="text" id="service" name="service" class="w-100 mb-2 position-relative p-2 fw-light text-start" data-bs-toggle="dropdown" placeholder="Select Service" aria-expanded="false" readonly>
-                                            <ul class="dropdown-menu">
-                                                <li class="dropdown-item fw-light" > Artificial Intelligence </li>
-                                                <li class="dropdown-item fw-light" > Mobile App Development</li>
-                                                <li class="dropdown-item fw-light" > Web Design and Development</li>
-                                                <li class="dropdown-item fw-light" > Customer Relation Management System</li>
-                                                <li class="dropdown-item fw-light" > Paid Ads Campaigns</li>
-                                                <li class="dropdown-item fw-light" > Creative Design Services</li>
-                                                <li class="dropdown-item fw-light" > Social Media Management</li>
-                                                <li class="dropdown-item fw-light" > Search Engine Optimization</li>
-                                                <li class="dropdown-item fw-light" > Content Creation</li>
-                                                <li class="dropdown-item fw-light" > Marketing Consulting Services</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="number"> Phone Number</label>
-                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="tel" name="number" id="number" placeholder="+9665394116885">
-                                 
-                                    </div>
-                                    <div class="col-12 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="message"> Message *</label>
-                                        <textarea cols="30" rows="10" class="areaMessage w-100 mb-2 position-relative p-2 fw-light text-start" name="message" id="message" placeholder="Tell us about your project..."></textarea>
-                                    </div>
-                                    <div class="col-12 d-flex flex-column mb-3">
-                                        <button type="submit" class="btn-arrow btn-submit fw-medium d-flex justify-content-center align-items-center py-3">Submit</button>
-                                    </div>
-                                </div>
-                                <div class="d-none" id="alert-sec">
-                                    <small>Please, fill in the required fields</small>
-                                <div>
-                            </form>
-                        </div>    
-                    </div>
-                </div>
-            </div>
-         </div>
+         <div data-section="contact"></div>
     </main>
 
     <footer>
@@ -261,6 +134,7 @@
     <script src="js/owl.carousel.min.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/data.js"></script>
+    <script src="js/sections.js"></script>
     <script src="js/cards.js"></script>
     <script src="js/script.js"></script>
     
