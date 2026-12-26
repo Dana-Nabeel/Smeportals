@@ -389,7 +389,7 @@ nav img{
     top: 50%;
     transform: translate(18px, -50%);
     transition: 0.6s;
-    content: url(/images/download.svg);
+    content: url(../images/download.svg);
     font-size: 18px;
 }
 
@@ -488,7 +488,7 @@ footer .footer2 .copyrights p {
 
 /* about us */
 .aboutUs .part1 {
-    background: url(/images/back.png) no-repeat;
+    background: url(../images/back.png) no-repeat;
     padding-bottom:2rem;
 }
 
@@ -940,7 +940,7 @@ transition: all 0.5s ease;
 .form-section::before {
     position: absolute;
     width: 100%;
-    content: url(/images/back.png);
+    content: url(../images/back.png);
     top: 0;
     right: 20%;
     overflow: hidden;
@@ -960,7 +960,7 @@ transition: all 0.5s ease;
 .get-in-touch-sidebar::before {
     width: 100%;
     position: absolute;
-    content: url(/images/Portals-tans-background.svg);
+    content: url(../images/Portals-tans-background.svg);
     background-size: cover;
     overflow: hidden;
     left: 0;
@@ -1087,4 +1087,72 @@ transition: all 0.5s ease;
     font-size: 18px;
     line-height: 30px;
     color: #fff;
+}
+
+.last-proj .project-thumb {
+    height: 285px;
+}
+
+.project-text {
+    padding-left: 80px;
+}
+
+/* small screens */
+.soft-title .backimg {
+    max-width: 100%;
+}
+
+@media (max-width: 1199px) {
+    .navbar {
+        left: 2.5%;
+    }
+    .navbar-collapse {
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 991px) {
+    .home .numbers .num-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 8px !important;
+    }
+    .home .numbers .num-card img {
+        margin: 0 0 10px;
+    }
+    .home .numbers .num-card h5 {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 767px) {
+    .project-text {
+        padding-left: 12px;
+    }
+    .contact .links-group {
+        flex-wrap: wrap !important;
+        gap: 10px;
+    }
+    .contact .links-group .links {
+        margin-right: 0 !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .applying .contact-info:nth-of-type(2) {
+        padding-left: 0;
+    }
+    .applying .contact-info img {
+        margin-left: 0;
+    }
+    .applying .contact-info h5 {
+        font-size: 14px;
+    }
+    .applying .apply-form {
+        padding: 20px;
+    }
+    .get-in-touch-sidebar {
+        padding: 40px 25px;
+    }
 }

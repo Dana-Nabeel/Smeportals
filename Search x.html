@@ -77,10 +77,10 @@
                 <div class="text-center">
                     <div class="row">
                         <div class="col-12 col-md-6 px-3 my-3">
-                            <img src="images/Macbook_Air_Mockup_3.png" class="w-100 mx-3 my-0" alt="">
+                            <img src="images/Macbook_Air_Mockup_3.png" class="w-100" alt="">
                         </div>
                         <div class="col-12 col-md-6 px-3 my-3">
-                            <img src="images/Macbook_Air_Mockup_7.png" class="w-100 mx-3 my-0" alt="">
+                            <img src="images/Macbook_Air_Mockup_7.png" class="w-100" alt="">
                         </div>
                     </div>
                 </div>
@@ -103,34 +103,7 @@
                 <div class="selected-title pt-4 my-5">
                     <h6 class="text-start fw-medium">Last projects</h6>
                 </div>
-                <div class="row">
-                    <div class="col-lg-4 my-3">
-                        <img src="images/0002.png" class="w-100 object-fit-cover " style="height: 285px;" alt="">
-                        <p class="fw-light text-capitalize mt-4 mx-3 px-3">wall mural design</p>
-                        <a href="Wall Mural Design.html" class="d-flex mx-3 px-3">
-                            <p class="text-center text-capitalize fw-light">view case study</p>
-                            <i class="fa-solid fa-arrow-right text-center mx-2 position-relative"></i>
-                        </a>
-                    </div>
-
-                    <div class="col-lg-4 my-3">
-                        <img src="images/03-2048x1127.jpg" class="w-100 object-fit-cover " style="height: 285px;" alt="">
-                        <p class="fw-light text-capitalize mt-4 mx-3 px-3">prince sultan college</p>
-                        <a href="Prince Sultan College.html" class="d-flex mx-3 px-3">
-                            <p class="text-center text-capitalize fw-light">view case study</p>
-                            <i class="fa-solid fa-arrow-right text-center mx-2 position-relative"></i>
-                        </a>
-                    </div>
-
-                    <div class="col-lg-4 my-3">
-                        <img src="images/04-2048x1127.jpg" class="w-100 object-fit-cover " style="height: 285px;" alt="">
-                        <p class="fw-light text-capitalize mt-4 mx-3 px-3">search x</p>
-                        <a href="Search x.html" class="d-flex mx-3 px-3">
-                            <p class="text-center text-capitalize fw-light">view case study</p>
-                            <i class="fa-solid fa-arrow-right text-center mx-2 position-relative"></i>
-                        </a>
-                    </div>
-                </div>
+                <div class="row" data-cards="otherProjects"></div>
             </div>
         </section>
 
@@ -153,14 +126,14 @@
                             <div class="contact-info text-center">
                                 <img src="images/phone.png" class="ms-1"  alt="">
                                 <p class="text-uppercase fw-normal m-0 text-center">Phone Number</p>
-                                <a class="text-decoration-none" href=""><h5 class="text-center fw-normal">+966539411885</h5></a>
+                                <a class="text-decoration-none" href="tel:+966539411885"><h5 class="text-center fw-normal">+966539411885</h5></a>
                             </div>
                         </div>
                     </div>
 <!-- form -->
                     <div class="col-lg-6 col-12 mt-5 mt-lg-0">
                         <div class="apply-form">
-                            <form action="" method="post">
+                            <form id="contactForm" novalidate>
                                 <div class="row">
                                     <div class="col-md-6 d-flex flex-column mb-3">
                                         <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="fname"> First Name *</label>
@@ -175,9 +148,9 @@
                                         <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="text" name="cname" id="cname" placeholder="Company Name">
                                     </div>
                                     <div class="col-md-6 d-flex flex-column mb-3">
-                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="fname"> Services *</label>
+                                        <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="service"> Services *</label>
                                         <div class="dropdown">
-                                            <input type="text"  class="w-100 mb-2 position-relative p-2 fw-light text-start" data-bs-toggle="dropdown" placeholder="Select Service" aria-expanded="false" readonly>
+                                            <input type="text" id="service" name="service" class="w-100 mb-2 position-relative p-2 fw-light text-start" data-bs-toggle="dropdown" placeholder="Select Service" aria-expanded="false" readonly>
                                             <ul class="dropdown-menu">
                                                 <li class="dropdown-item fw-light" > Artificial Intelligence </li>
                                                 <li class="dropdown-item fw-light" > Mobile App Development</li>
@@ -194,7 +167,7 @@
                                     </div>
                                     <div class="col-md-6 d-flex flex-column mb-3">
                                         <label class="form-label fw-light w-100 mb-3 text-start text-capitalize" for="number"> Phone Number</label>
-                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="number" name="number" id="number" placeholder="+9665394116885">
+                                        <input class="w-100 mb-2 position-relative p-2 fw-light text-start" type="tel" name="number" id="number" placeholder="+9665394116885">
                                  
                                     </div>
                                     <div class="col-12 d-flex flex-column mb-3">
@@ -286,6 +259,8 @@
     <script src="js/jquery-3.7.1.min.js"></script>
     <script src="js/owl.carousel.min.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/cards.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
